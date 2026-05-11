@@ -36,3 +36,24 @@ int main()
 
     return 0;
 }
+
+/*
+Recursos aprendidos neste exercício:
+1. Operador de módulo (%): Utilizado para obter o resto da divisão inteira, essencial para identificar paridade.
+2. Contadores: Uso de variáveis incrementais (pares++, impares++) para quantificar ocorrências.
+3. Estrutura condicional completa (if-else): Execução de diferentes blocos de código com base em uma condição.
+4. Inicialização de variáveis: Importância de zerar contadores antes do uso para evitar valores residuais na memória.
+5. Lógica de paridade: Aplicação prática de conceitos matemáticos na programação.
+*/
+
+/*
+[x] variáveis (int numero, int pares, int impares, const int LIMITE, int i)
+[x] tipagem (int)
+[x] constantes (const)
+[x] estrutura de repetição (for)
+[x] entrada de dados (cin)
+[x] saída de dados (cout)
+[x] controle de fluxo (if-else, return)
+[x] operadores (módulo %, ++, ==, <=, =)
+[x] contadores (variável++)
+*/

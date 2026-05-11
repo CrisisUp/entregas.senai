@@ -45,3 +45,24 @@ int main()
 
     return 0;
 }
+
+/*
+Recursos aprendidos neste exercício:
+1. Biblioteca '#include <cmath>': Utilizada para funções matemáticas complexas, como a raiz quadrada ('sqrt').
+2. Otimização de Algoritmos: Redução do número de iterações (de N para raiz de N) para melhorar a performance.
+3. Uso de 'break': Comando para interromper a execução do laço assim que a condição de parada lógica for atingida.
+4. Tipo booleano ('bool'): Uso de variáveis de estado (true/false) para controlar a lógica de decisão final.
+5. Casos de Borda: Tratamento de entradas específicas (números <= 1) que fogem à regra geral do algoritmo.
+*/
+
+/*
+[x] variáveis (int numero, int i, int limite, bool ehPrimo)
+[x] tipagem (int, bool)
+[x] estrutura de repetição (for)
+[x] entrada de dados (cin)
+[x] saída de dados (cout)
+[x] controle de fluxo (if-else, break, return)
+[x] operadores (módulo %, <=, ++, ==, =)
+[x] biblioteca math (sqrt)
+[x] otimização
+*/

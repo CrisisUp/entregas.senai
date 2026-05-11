@@ -42,3 +42,23 @@ int main()
 
     return 0;
 }
+
+/*
+Recursos aprendidos neste exercício:
+1. Algoritmo de Fibonacci: Implementação de uma das sequências matemáticas mais famosas da computação.
+2. Lógica de Deslocamento (Swap): Técnica de atualizar variáveis de estado (t1 = t2; t2 = proximo) para preparar a próxima iteração.
+3. Uso de 'continue': Comando para saltar o restante do bloco do laço e ir para a próxima iteração, útil para tratar casos especiais (1º e 2º termos).
+4. Tipos de longa duração ('long long'): Uso de variáveis de 64 bits para suportar o crescimento rápido dos termos da sequência.
+5. Formatação condicional de saída: Controle da vírgula e espaço para garantir uma exibição limpa no console.
+*/
+
+/*
+[x] variáveis (int n, int i, long long t1, long long t2, long long proximoTermo)
+[x] tipagem (int, long long)
+[x] estrutura de repetição (for)
+[x] entrada de dados (cin)
+[x] saída de dados (cout)
+[x] controle de fluxo (if, continue, return)
+[x] operadores (+, =, <=, ++, ==)
+[x] lógica de deslocamento
+*/

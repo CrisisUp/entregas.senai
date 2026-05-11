@@ -31,3 +31,23 @@ int main()
 
     return 0;
 }
+
+/*
+Recursos aprendidos neste exercício:
+1. Tipo de dado 'long long': Uso de tipos com maior capacidade para evitar estouro de memória (overflow) em cálculos que crescem exponencialmente.
+2. Cálculo de Fatorial: Implementação de lógica matemática utilizando acumulação por multiplicação.
+3. Operador de atribuição composta (*=): Forma simplificada de realizar multiplicações sucessivas em uma mesma variável.
+4. Validação matemática: Tratamento de exceções (números negativos) que não possuem definição no domínio do problema.
+5. Casos base: Compreensão de como o laço de repetição lida com valores específicos como 0 e 1.
+*/
+
+/*
+[x] variáveis (int n, int i, long long fatorial)
+[x] tipagem (int, long long)
+[x] estrutura de repetição (for)
+[x] entrada de dados (cin)
+[x] saída de dados (cout)
+[x] controle de fluxo (if, return)
+[x] operadores (<=, *=, ++, <, =)
+[x] lógica matemática (fatorial)
+*/

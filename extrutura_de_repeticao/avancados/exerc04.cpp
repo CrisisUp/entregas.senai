@@ -26,3 +26,23 @@ int main()
 
     return 0;
 }
+
+/*
+Recursos aprendidos neste exercício:
+1. Decomposição Numérica: Uso de operadores matemáticos (`%` e `/`) para isolar e remover dígitos de um número.
+2. Construção de Números: Lógica de multiplicar por 10 para "deslocar" casas decimais para a esquerda.
+3. Estrutura de repetição 'while': Ideal para situações onde o número de iterações depende de uma condição que se altera dinamicamente (número chegar a zero).
+4. Preservação de Estado: Cópia do valor original de uma variável antes que ela seja consumida pelo algoritmo.
+5. Manipulação Matemática: Técnica de inversão de valores sem o uso de estruturas de dados auxiliares ou conversão de tipos (strings).
+*/
+
+/*
+[x] variáveis (int numero, int invertido, int resto, int original)
+[x] tipagem (int)
+[x] estrutura de repetição (while)
+[x] entrada de dados (cin)
+[x] saída de dados (cout)
+[x] controle de fluxo (return)
+[x] operadores (divisão /, módulo %, !=, *, +, =)
+[x] lógica matemática
+*/
